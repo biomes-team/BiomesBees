@@ -53,6 +53,7 @@
         <defName>BMT_BeeSwarmCore</defName>
         <label>central swarm</label>
         <hitPoints>50</hitPoints>
+        <executionPartPriority>500</executionPartPriority>
         <permanentInjuryChanceFactor>0</permanentInjuryChanceFactor>
         <skinCovered>false</skinCovered>
         <frostbiteVulnerability>0.01</frostbiteVulnerability>
