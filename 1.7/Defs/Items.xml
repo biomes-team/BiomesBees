@@ -110,7 +110,7 @@
     </statBases>
     <comps>
       <li Class="CompProperties_Rottable">
-        <daysToRotStart>150</daysToRotStart>
+        <daysToRotStart>15000</daysToRotStart>
         <rotDestroys>true</rotDestroys>
       </li>
     </comps>
