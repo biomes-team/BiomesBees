@@ -3,7 +3,7 @@
 
 	<TerrainDef ParentName="FloorBase">
 		<defName>BMT_WaxFloor</defName>
-		<label>beeswax floor</label>
+		<label>beeswax</label>
 		<description>Flooring made from beeswax. It is quite beautiful but hard to clean.</description>
 		<texturePath>BMT_Bees/Terrains/Beeswax</texturePath>
 		<pollutionOverlayTexturePath>Terrain/Surfaces/RoughStonePollutionOverlay</pollutionOverlayTexturePath>
